@@ -12,13 +12,23 @@ Basic digital logic built and simulated in **Logisim**: AND, OR, NOT, NAND, NOR,
 
 ## 🧭 VLSI Design Flow
 ```mermaid
-flowchart LR
-A[Specification]:::a-->B[Architecture]:::a-->C[RTL Design]:::b-->D[Verification]:::b-->E[Synthesis]:::c
-E-->F[Physical Design]:::c-->G[Timing and Power]:::d-->H[Fabrication]:::d-->I[Testing]:::d
-classDef a fill:#8b5cf6,color:#fff
-classDef b fill:#ec4899,color:#fff
-classDef c fill:#06b6d4,color:#000
-classDef d fill:#22c55e,color:#000
+flowchart TD
+    A[Specification] --> B[Architecture]
+    B --> C[RTL Design]
+    C --> D[Verification]
+    D --> E[Synthesis]
+    E --> F[Physical Design]
+    F --> G[Timing and Power]
+    G --> H[Fabrication]
+    H --> I[Testing]
+    classDef a fill:#8b5cf6,color:#fff
+    classDef b fill:#ec4899,color:#fff
+    classDef c fill:#06b6d4,color:#000
+    classDef d fill:#22c55e,color:#000
+    class A,B a
+    class C,D b
+    class E,F c
+    class G,H,I d
 ```
 
 ## 🔢 Truth Table
